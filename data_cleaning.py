@@ -4,7 +4,6 @@ DATATHON 2025 - ASTRAZENECA CASH FLOW CHALLENGE
 01_data_cleaning.py - Data Processing Pipeline
 ================================================================================
 
-This script performs:
 1. Load and clean main transaction data
 2. Remove duplicate transactions
 3. Join supporting tables (Category Linkage, Country Mapping, Exchange Rate)
@@ -12,24 +11,7 @@ This script performs:
 5. Create train/test split
 6. Generate data quality report
 
-================================================================================
-IMPORTANT: CASH FLOW SIGN CONVENTION
-================================================================================
-  Positive (+) amounts = INFLOW  = Money coming IN  (received)
-  Negative (-) amounts = OUTFLOW = Money going OUT  (paid)
-  
-  Examples:
-    +$100,000 AR    = Customer paid us $100K (money IN)
-    -$50,000  AP    = We paid vendor $50K (money OUT)
-    -$20,000  Payroll = We paid employees $20K (money OUT)
-  
-  Net Cash Flow = Sum of all amounts (positive + negative)
-  If Net Cash Flow is negative, more money went OUT than came IN.
-================================================================================
 
-Author: Datathon Team
-Date: 2025-12-19
-================================================================================
 """
 
 import pandas as pd

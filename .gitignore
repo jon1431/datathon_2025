@@ -27,3 +27,8 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+nul
+
+# Temporary files
+*.tmp
+*.log

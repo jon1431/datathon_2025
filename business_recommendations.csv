@@ -1,0 +1,11 @@
+Category,Priority,Recommendation,Rationale,Impact,Effort
+Forecasting,High,Implement monthly forecast updates,Model shows 60% direction accuracy and $1.84M average error. Monthly updates will improve accuracy as new data arrives.,Medium,Low
+Forecasting,Medium,Use confidence intervals for scenario planning,"95% CI coverage is 86%, indicating well-calibrated uncertainty. Use best/worst case scenarios for planning.",High,Low
+Cash Flow Management,High,Optimize AR collection timing,AR drives 85% of inflows ($107.2M). Improving collection speed by 1 week could improve cash position by ~$2.44M per week.,High,Medium
+Cash Flow Management,High,Review netting operations timing,Netting AP drives 52% of outflows ($64.2M). Optimizing timing could improve cash flow predictability.,High,Medium
+Entity Management,Medium,Monitor MY10 closely,MY10 has largest negative cash flow ($-1.6M). Review operations and payment terms.,Medium,Low
+Entity Management,Low,Leverage TW10 cash position,TW10 has largest positive cash flow ($1.1M). Consider inter-entity cash optimization.,Low,Medium
+Risk Management,Medium,Set up automated liquidity alerts,"Forecast shows no immediate liquidity risk, but monitoring is critical. Set alerts for balance < $1M.",High,Low
+Risk Management,Low,Maintain credit line as buffer,Worst case scenario shows balance could drop to $-84.2M. Credit line provides safety buffer.,Medium,Low
+Process Improvement,Medium,Automate anomaly detection,"18,368 transactions flagged for review. Automated detection can improve data quality and forecast accuracy.",Medium,Medium
+Process Improvement,Low,Create entity-specific dashboards,Different entities show different patterns. Entity-specific views enable targeted management.,Low,Medium

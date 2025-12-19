@@ -1,0 +1,6 @@
+Pattern,Description,Action,Priority
+Monthly Seasonality,"Strongest month: 6 ($0.5M avg), Weakest: 4 ($-0.8M avg)",Plan for seasonal variations,High
+AR Collection Cycle,Large AR collections occur approximately every 3.9 weeks,Monitor AR collection timing for liquidity planning,High
+Netting Operations Cycle,Large netting outflows occur approximately every 3.9 weeks,Coordinate netting timing with AR collections,High
+Entity Concentration,MY10 represents 40.3% of total cash flow,Monitor entity-specific risks,Medium
+Volatility Trend,Volatility increased by 5.6% over time,Adjust forecast uncertainty accordingly,Medium
