@@ -1,0 +1,29 @@
+# Exclude project documentation
+CLAUDE.md
+PROJECT_PLAN.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.qodo/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
